@@ -12,5 +12,5 @@
 
 ## Скриншоты
 
-![Результат](result_Lab08_podbereznikov.PNG)
-![Git](git_Lab08_podbereznikov.PNG)
+![Результат](img/result_Lab08_podbereznikov.PNG)
+![Git](img/git_Lab08_podbereznikov.PNG)
